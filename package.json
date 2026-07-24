@@ -1,0 +1,13 @@
+{
+  "name": "portfolio-mern",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace=client",
+    "start": "npm run start --workspace=server"
+  }
+}
